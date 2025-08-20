@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I’m Andrey Abad
 
-<!--
-**AndreyAbadS/AndreyabadS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer passionate about improving lives through technology.
 
-Here are some ideas to get you started:
+- 🌎 **From:** Acapulco Gro, Mexico  
+- 🎂 **Age:** 26 years old
+- 💻 **Tech Stack:** Java, Kotlin, Spring Boot, Azure, IntelliJ IDEA, MySQL, PostgreSQL
+- 🗂️ **Favorite Repository:** crudEmplyed
+- 💡 I love creating solutions that make people's lives better.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I Do
+
+- Design and build software that aims to positively impact people’s lives.
+- Share knowledge through software videos.
+- Continuously learn and experiment with new technologies.
+
+## 🎵 Hobbies & Interests
+
+- Playing guitar  
+- Making videos about software  
+- Playing videogames  
+- Sports: Swimming and boxing
+
+## 🌐 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/andrey-abad/)
+
+---
+Let's build a better world, one line of code at a time!
